@@ -53,4 +53,11 @@ After that we start ipsec with sudo systemctl start ipsec and run sudo ipsec ver
 
 At that point we can verify the VPN tunnel using: tcpdump -n -i [interface name] esp or udp port 500 or udp port 4500
 
+## Network Diagram
+![](https://github.com/williamCyber/SEC440/blob/master/4.PNG)
 
+## Problem:
+	Certain computers on the LAN need to be able to have full unrestricted access to the internet. Instead of writing specific rules in the vyos config we will implement a vpn solution that will initiate a connection to the outside beyond the vyos firewalls.
+
+##Solution 
+LibreSwan vpn is a flavor of openswan vpn used on some distros of linux, like arch.
