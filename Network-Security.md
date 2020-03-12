@@ -49,7 +49,7 @@ After that we needed to configure the firewall on our centos 7 box using the fol
 
 After that we start ipsec with sudo systemctl start ipsec and run sudo ipsec verify to verify that all of our correct config options were loaded properly. The output should look like this:
 
-
+![](https://github.com/williamCyber/SEC440/blob/master/3.PNG)
 
 At that point we can verify the VPN tunnel using: tcpdump -n -i [interface name] esp or udp port 500 or udp port 4500
 
